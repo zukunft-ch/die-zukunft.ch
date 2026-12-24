@@ -1,18 +1,18 @@
 # Zukunftslabor research agenda: what the lab is working on next. Rendered by agenda.html,
 # public questions/corrections come from GitHub issues (data/lab_issues.json, scripts/build_llms.py).
 # status: "geplant" | "in Arbeit" | "erledigt"
-updated = "2026-11-08"
+updated = "2026-12-24"
 
 [[item]]
 id = "ahv-mwst"
-status = "in Arbeit"
+status = "erledigt"
 pillar = "uebergaenge"
 due = "2026-11"
 text = { de = "AHV-Zusatzfinanzierung über die Mehrwertsteuer: die Zahlen zur Abstimmung vom 29. November 2026 (Finanzierungslücke, Belastung pro Haushalt, Demografie).", fr = "Financement additionnel de l'AVS par la TVA : les chiffres de la votation du 29 novembre 2026 (déficit de financement, charge par ménage, démographie).", it = "Finanziamento aggiuntivo dell'AVS tramite l'IVA: i numeri della votazione del 29 novembre 2026 (lacuna di finanziamento, onere per economia domestica, demografia).", en = "Additional AHV financing through VAT: the numbers behind the vote of 29 November 2026 (financing gap, burden per household, demography)." }
 
 [[item]]
 id = "sprachen"
-status = "in Arbeit"
+status = "erledigt"
 pillar = "sprache-verstaendigung"
 due = "2026-11"
 text = { de = "Verstehen wir uns noch? Landessprachen, Englisch und Sprachkenntnisse in Zahlen.", fr = "Nous comprenons-nous encore ? Langues nationales, anglais et compétences linguistiques en chiffres.", it = "Ci capiamo ancora? Lingue nazionali, inglese e competenze linguistiche in cifre.", en = "Do we still understand each other? National languages, English and language skills in numbers." }

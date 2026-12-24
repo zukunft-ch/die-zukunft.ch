@@ -27,6 +27,8 @@ Con la 13a rendita, il risultato di ripartizione dell'AVS diventa negativo nel 2
 
 <!-- more -->
 
+**Aggiornamento del 24 dicembre 2026.** Il 29 novembre 2026 l'elettorato ha respinto l'aumento dell'IVA a favore dell'AVS con il 55,2 % di no (Cantoni: 21½ a 1½). Per le cifre qui sotto significa che, fino a un nuovo progetto, vale il percorso senza finanziamento supplementare, con un deficit di ripartizione di circa 4,9 miliardi di franchi nel 2035 secondo le prospettive dell'UFAS del luglio 2026. Le cifre stesse restano invariate.
+
 ---
 
 ## Metodologia

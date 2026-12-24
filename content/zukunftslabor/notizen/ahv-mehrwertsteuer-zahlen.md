@@ -27,6 +27,8 @@ Mit der 13. AHV-Rente kippt das Umlageergebnis der AHV 2026 ins Minus: Laut den 
 
 <!-- more -->
 
+**Nachtrag vom 24. Dezember 2026.** Am 29. November 2026 hat die Stimmbevölkerung die Mehrwertsteuererhöhung für die AHV mit 55,2 % Nein abgelehnt (Stände 21½ zu 1½). Für die Zahlen unten heisst das: Bis zu einer neuen Vorlage gilt der Pfad ohne Zusatzfinanzierung, mit einem Umlagedefizit von rund 4,9 Milliarden Franken im Jahr 2035 nach den BSV-Perspektiven vom Juli 2026. Die Zahlen selbst bleiben unverändert.
+
 ---
 
 ## Methodik

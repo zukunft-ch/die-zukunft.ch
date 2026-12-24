@@ -9,21 +9,21 @@ Die Schweiz stimmt viermal pro Jahr über Bundesvorlagen ab. Diese Seite ist ein
 
 ---
 
-## Nächste Abstimmung — 29. November 2026
+## Letzte Abstimmung — 29. November 2026
 
-Vier Vorlagen stehen zur Abstimmung. Die ausführliche Einordnung findet sich im Artikel [Abstimmung vom 29. November 2026: vier Vorlagen, fünf Pfeiler](https://die-zukunft.ch/aktuelles/abstimmung-29-november-2026/).
+Vier Vorlagen: zwei angenommen, zwei abgelehnt. Die ausführliche Einordnung findet sich im Artikel [Abstimmung vom 29. November 2026: vier Vorlagen, fünf Pfeiler](https://die-zukunft.ch/aktuelles/abstimmung-29-november-2026/).
 
-**Bundesbeschluss über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer.** Will die AHV über eine höhere Mehrwertsteuer zusätzlich finanzieren; als Verfassungsänderung kommt der Beschluss obligatorisch vors Volk. Konsum statt Lohn als Finanzierungsbasis liegt in unserer Logik — die Spannung ist die Teilfinanzierung: mit dem Bundesbeitrag rund die Hälfte der Kosten, der Rest bleibt offen. → Pfeiler [Grundeinkommen](https://die-zukunft.ch/grundeinkommen/) und [Offener Staat](https://die-zukunft.ch/offener-staat/). Bundesrat und Parlament: Ja.
+**Bundesbeschluss über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer.** Wollte die AHV über eine höhere Mehrwertsteuer zusätzlich finanzieren; als Verfassungsänderung kam der Beschluss obligatorisch vors Volk. Konsum statt Lohn als Finanzierungsbasis liegt in unserer Logik — die Spannung ist die Teilfinanzierung: mit dem Bundesbeitrag rund die Hälfte der Kosten, der Rest bleibt offen. → Pfeiler [Grundeinkommen](https://die-zukunft.ch/grundeinkommen/) und [Offener Staat](https://die-zukunft.ch/offener-staat/). Volk: Nein (55,2 %), Stände: Nein (21½ zu 1½).
 
-**Volksinitiative «Für eine Einschränkung von Feuerwerk».** Will Verkauf und Gebrauch lauter Feuerwerkskörper für Private schweizweit verbieten. Benennt ein reales Problem verdichteter Städte — die Spannung ist die Ebene: ein Verfassungsartikel für eine Regel, die Gemeinden heute selbst setzen können. → Pfeiler [Städte & Wohnen](https://die-zukunft.ch/stadte-wohnen/). Bundesrat und Parlament: Nein.
+**Volksinitiative «Für eine Einschränkung von Feuerwerk».** Wollte Verkauf und Gebrauch lauter Feuerwerkskörper für Private schweizweit verbieten. Benennt ein reales Problem verdichteter Städte — die Spannung ist die Ebene: ein Verfassungsartikel für eine Regel, die Gemeinden heute selbst setzen können. → Pfeiler [Städte & Wohnen](https://die-zukunft.ch/stadte-wohnen/). Volk: Ja (59,8 %), Stände: alle Ja.
 
-**Volksinitiative «Ja zu fairen Bundessteuern auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!».** Will die Heiratsstrafe bei der direkten Bundessteuer abschaffen und Ehepaare weiterhin gemeinsam veranlagen — ein anderes Modell als die im März angenommene Individualbesteuerung. Das Ziel ist entschieden — die Spannung ist die Doppelspurigkeit: zwei Systeme für dieselben Menschen, mit Ausfällen von bis zu 3 Milliarden. → Pfeiler [Offener Staat](https://die-zukunft.ch/offener-staat/). Bundesrat und Parlament: Nein.
+**Volksinitiative «Ja zu fairen Bundessteuern auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!».** Wollte die Heiratsstrafe bei der direkten Bundessteuer abschaffen und Ehepaare weiterhin gemeinsam veranlagen — ein anderes Modell als die im März angenommene Individualbesteuerung. Das Ziel ist entschieden — die Spannung ist die Doppelspurigkeit: zwei Systeme für dieselben Menschen, mit Ausfällen von bis zu 3 Milliarden. → Pfeiler [Offener Staat](https://die-zukunft.ch/offener-staat/). Volk: Nein (58,9 %), Stände: Nein (20½ zu 2½).
 
-**Änderung des Bundesgesetzes über das Kriegsmaterial.** Will die Exportregeln für Kriegsmaterial lockern: Lieferungen an Partnerstaaten auch im Konfliktfall, weniger Nichtwiederausfuhr-Erklärungen und eine Klausel, mit der der Bundesrat bei ausserordentlichen Umständen von den Bewilligungskriterien abweichen kann; ein Referendum bringt die Vorlage vors Volk. Schutzfähigkeit braucht eine industrielle Basis — die Spannung ist die Kontrolle: Ermessen der Exekutive statt klarer Regeln im Gesetz. → Pfeiler [Neutralität & Frieden](https://die-zukunft.ch/neutralitaet-frieden/) und [Energie & Resilienz](https://die-zukunft.ch/energy-resilience/). Bundesrat und Parlament: Ja.
+**Änderung des Bundesgesetzes über das Kriegsmaterial.** Wollte die Exportregeln für Kriegsmaterial lockern: Lieferungen an Partnerstaaten auch im Konfliktfall, weniger Nichtwiederausfuhr-Erklärungen und eine Klausel, mit der der Bundesrat bei ausserordentlichen Umständen von den Bewilligungskriterien abweichen kann; ein Referendum brachte die Vorlage vors Volk. Schutzfähigkeit braucht eine industrielle Basis — die Spannung ist die Kontrolle: Ermessen der Exekutive statt klarer Regeln im Gesetz. → Pfeiler [Neutralität & Frieden](https://die-zukunft.ch/neutralitaet-frieden/) und [Energie & Resilienz](https://die-zukunft.ch/energy-resilience/). Volk: Ja (54,3 %).
 
 ---
 
-## Letzte Abstimmung — 27. September 2026
+## Davor — 27. September 2026
 
 Zwei Volksinitiativen, beide abgelehnt. Die ausführliche Einordnung findet sich im Artikel [Abstimmung vom 27. September 2026: zwei Initiativen, drei Pfeiler](https://die-zukunft.ch/aktuelles/abstimmung-27-september-2026/).
 

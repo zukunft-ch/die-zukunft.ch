@@ -9,21 +9,21 @@ La Suisse vote quatre fois par an sur des objets fédéraux. Cette page est une 
 
 ---
 
-## Prochaine votation — 29 novembre 2026
+## Dernière votation — 29 novembre 2026
 
-Quatre objets sont soumis au vote. La mise en perspective complète se trouve dans l'article [Votation du 29 novembre 2026 : quatre objets, cinq piliers](@/aktuelles/abstimmung-29-november-2026.fr.md).
+Quatre objets : deux acceptés, deux rejetés. La mise en perspective complète se trouve dans l'article [Votation du 29 novembre 2026 : quatre objets, cinq piliers](@/aktuelles/abstimmung-29-november-2026.fr.md).
 
-**Arrêté fédéral sur le financement additionnel de l'AVS par une augmentation de la TVA.** Veut financer l'AVS en plus par une TVA plus élevée ; en tant que modification constitutionnelle, l'arrêté est soumis obligatoirement au peuple. La consommation plutôt que le salaire comme base de financement s'inscrit dans notre logique — la tension est le financement partiel : avec la contribution de la Confédération, environ la moitié des coûts, le reste demeure ouvert. → Piliers [Revenu de base](@/grundeinkommen.fr.md) et [État ouvert](@/offener-staat.fr.md). Conseil fédéral et Parlement : oui.
+**Arrêté fédéral sur le financement additionnel de l'AVS par une augmentation de la TVA.** Voulait financer l'AVS en plus par une TVA plus élevée ; en tant que modification constitutionnelle, l'arrêté a été soumis obligatoirement au peuple. La consommation plutôt que le salaire comme base de financement s'inscrit dans notre logique — la tension est le financement partiel : avec la contribution de la Confédération, environ la moitié des coûts, le reste demeure ouvert. → Piliers [Revenu de base](@/grundeinkommen.fr.md) et [État ouvert](@/offener-staat.fr.md). Peuple : non (55,2 %), cantons : non (21½ contre 1½).
 
-**Initiative populaire « Pour une limitation des feux d'artifice ».** Veut interdire dans toute la Suisse la vente et l'usage de feux d'artifice bruyants par les particuliers. Nomme un problème réel des villes densifiées — la tension est le niveau : un article constitutionnel pour une règle que les communes peuvent fixer elles-mêmes aujourd'hui. → Pilier [Villes et logement](@/stadte-wohnen.fr.md). Conseil fédéral et Parlement : non.
+**Initiative populaire « Pour une limitation des feux d'artifice ».** Voulait interdire dans toute la Suisse la vente et l'usage de feux d'artifice bruyants par les particuliers. Nomme un problème réel des villes densifiées — la tension est le niveau : un article constitutionnel pour une règle que les communes peuvent fixer elles-mêmes aujourd'hui. → Pilier [Villes et logement](@/stadte-wohnen.fr.md). Peuple : oui (59,8 %), cantons : tous oui.
 
-**Initiative populaire « Oui à des impôts fédéraux équitables aussi pour les couples mariés – Pour en finir avec la discrimination du mariage ! ».** Veut supprimer la pénalisation du mariage dans l'impôt fédéral direct tout en maintenant l'imposition commune des couples mariés — un autre modèle que l'imposition individuelle acceptée en mars. L'objectif est tranché — la tension est le doublon : deux systèmes pour les mêmes personnes, avec des pertes allant jusqu'à 3 milliards. → Pilier [État ouvert](@/offener-staat.fr.md). Conseil fédéral et Parlement : non.
+**Initiative populaire « Oui à des impôts fédéraux équitables aussi pour les couples mariés – Pour en finir avec la discrimination du mariage ! ».** Voulait supprimer la pénalisation du mariage dans l'impôt fédéral direct tout en maintenant l'imposition commune des couples mariés — un autre modèle que l'imposition individuelle acceptée en mars. L'objectif est tranché — la tension est le doublon : deux systèmes pour les mêmes personnes, avec des pertes allant jusqu'à 3 milliards. → Pilier [État ouvert](@/offener-staat.fr.md). Peuple : non (58,9 %), cantons : non (20½ contre 2½).
 
-**Modification de la loi fédérale sur le matériel de guerre.** Veut assouplir les règles d'exportation du matériel de guerre : livraisons à des États partenaires même en cas de conflit, moins de déclarations de non-réexportation et une clause permettant au Conseil fédéral de déroger aux critères d'autorisation dans des circonstances extraordinaires ; un référendum porte l'objet devant le peuple. La capacité de protection a besoin d'une base industrielle — la tension est le contrôle : appréciation de l'exécutif au lieu de règles claires dans la loi. → Piliers [Neutralité et paix](@/neutralitaet-frieden.fr.md) et [Énergie et résilience](@/energy-resilience.fr.md). Conseil fédéral et Parlement : oui.
+**Modification de la loi fédérale sur le matériel de guerre.** Voulait assouplir les règles d'exportation du matériel de guerre : livraisons à des États partenaires même en cas de conflit, moins de déclarations de non-réexportation et une clause permettant au Conseil fédéral de déroger aux critères d'autorisation dans des circonstances extraordinaires ; un référendum a porté l'objet devant le peuple. La capacité de protection a besoin d'une base industrielle — la tension est le contrôle : appréciation de l'exécutif au lieu de règles claires dans la loi. → Piliers [Neutralité et paix](@/neutralitaet-frieden.fr.md) et [Énergie et résilience](@/energy-resilience.fr.md). Peuple : oui (54,3 %).
 
 ---
 
-## Dernière votation — 27 septembre 2026
+## Auparavant — 27 septembre 2026
 
 Deux initiatives populaires, toutes deux rejetées. La mise en perspective complète se trouve dans l'article [Votation du 27 septembre 2026 : deux initiatives, trois piliers](@/aktuelles/abstimmung-27-september-2026.fr.md).
 

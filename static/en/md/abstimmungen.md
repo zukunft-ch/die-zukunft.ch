@@ -9,21 +9,21 @@ Switzerland votes on federal proposals four times a year. This page is a permane
 
 ---
 
-## Next vote — 29 November 2026
+## Last vote — 29 November 2026
 
-Four proposals are on the ballot. The full framing is in the article [29 November 2026 vote: four proposals, five pillars](@/aktuelles/abstimmung-29-november-2026.en.md).
+Four proposals: two accepted, two rejected. The full framing is in the article [29 November 2026 vote: four proposals, five pillars](@/aktuelles/abstimmung-29-november-2026.en.md).
 
-**Federal decree on additional financing of the AHV through a VAT increase.** Seeks to top up old-age pension funding through a higher VAT; as a constitutional amendment it goes to a mandatory popular vote. Consumption rather than wages as the financing base fits our logic — the tension is the partial funding: together with the federal contribution about half of the cost, the rest stays open. → Pillars [Basic income](@/grundeinkommen.en.md) and [Open government](@/offener-staat.en.md). Federal Council and Parliament: yes.
+**Federal decree on additional financing of the AHV through a VAT increase.** Sought to top up old-age pension funding through a higher VAT; as a constitutional amendment it went to a mandatory popular vote. Consumption rather than wages as the financing base fits our logic — the tension is the partial funding: together with the federal contribution about half of the cost, the rest stays open. → Pillars [Basic income](@/grundeinkommen.en.md) and [Open government](@/offener-staat.en.md). People: no (55.2%), cantons: no (21½ to 1½).
 
-**Popular initiative "For a restriction of fireworks".** Seeks a nationwide ban on the sale and use of loud fireworks by private individuals. Names a real problem of densified cities — the tension is the level: a constitutional article for a rule municipalities can set themselves today. → Pillar [Cities & housing](@/stadte-wohnen.en.md). Federal Council and Parliament: no.
+**Popular initiative "For a restriction of fireworks".** Sought a nationwide ban on the sale and use of loud fireworks by private individuals. Names a real problem of densified cities — the tension is the level: a constitutional article for a rule municipalities can set themselves today. → Pillar [Cities & housing](@/stadte-wohnen.en.md). People: yes (59.8%), cantons: all yes.
 
-**Popular initiative "Yes to fair federal taxes for married couples too – end the discrimination of marriage!".** Seeks to abolish the marriage penalty in direct federal tax while keeping joint assessment of married couples — a different model from the individual taxation accepted in March. The goal is settled — the tension is the duplication: two systems for the same people, with losses of up to 3 billion. → Pillar [Open government](@/offener-staat.en.md). Federal Council and Parliament: no.
+**Popular initiative "Yes to fair federal taxes for married couples too – end the discrimination of marriage!".** Sought to abolish the marriage penalty in direct federal tax while keeping joint assessment of married couples — a different model from the individual taxation accepted in March. The goal is settled — the tension is the duplication: two systems for the same people, with losses of up to 3 billion. → Pillar [Open government](@/offener-staat.en.md). People: no (58.9%), cantons: no (20½ to 2½).
 
-**Amendment to the Federal Act on War Material.** Seeks to relax war material export rules: deliveries to partner states even in a conflict, fewer non-re-export declarations, and a clause letting the Federal Council deviate from the licensing criteria in extraordinary circumstances; a referendum brings the proposal to the people. Protective capability needs an industrial base — the tension is control: executive discretion instead of clear rules in the law. → Pillars [Neutrality & peace](@/neutralitaet-frieden.en.md) and [Energy & resilience](@/energy-resilience.en.md). Federal Council and Parliament: yes.
+**Amendment to the Federal Act on War Material.** Sought to relax war material export rules: deliveries to partner states even in a conflict, fewer non-re-export declarations, and a clause letting the Federal Council deviate from the licensing criteria in extraordinary circumstances; a referendum brought the proposal to the people. Protective capability needs an industrial base — the tension is control: executive discretion instead of clear rules in the law. → Pillars [Neutrality & peace](@/neutralitaet-frieden.en.md) and [Energy & resilience](@/energy-resilience.en.md). People: yes (54.3%).
 
 ---
 
-## Last vote — 27 September 2026
+## Before that — 27 September 2026
 
 Two popular initiatives, both rejected. The full framing is in the article [27 September 2026 vote: two initiatives, three pillars](@/aktuelles/abstimmung-27-september-2026.en.md).
 

@@ -9,6 +9,8 @@ Avec la 13e rente, le résultat de répartition de l'AVS devient négatif en 202
 
 <!-- more -->
 
+**Mise à jour du 24 décembre 2026.** Le 29 novembre 2026, le corps électoral a rejeté la hausse de la TVA en faveur de l'AVS par 55,2 % de non (cantons : 21½ contre 1½). Pour les chiffres ci-dessous, cela signifie que, jusqu'à un nouveau projet, c'est la trajectoire sans financement additionnel qui s'applique, avec un déficit de répartition d'environ 4,9 milliards de francs en 2035 selon les perspectives de l'OFAS de juillet 2026. Les chiffres eux-mêmes restent inchangés.
+
 ---
 
 ## Méthodologie

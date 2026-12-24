@@ -27,6 +27,8 @@ With the 13th pension, the AHV's pay-as-you-go result (Umlageergebnis) turns neg
 
 <!-- more -->
 
+**Update of 24 December 2026.** On 29 November 2026 voters rejected the VAT increase for the AHV with 55.2% no (cantons 21½ to 1½). For the figures below this means that, until a new proposal, the path without additional financing applies, with a pay-as-you-go deficit of around CHF 4.9 billion in 2035 according to the FSIO projections of July 2026. The figures themselves are unchanged.
+
 ---
 
 ## Methodology

@@ -8,21 +8,21 @@ La Svizzera vota quattro volte all'anno su oggetti federali. Questa pagina è un
 
 ---
 
-## Prossima votazione — 29 novembre 2026
+## Ultima votazione — 29 novembre 2026
 
-Quattro oggetti sono in votazione. La contestualizzazione completa si trova nell'articolo [Votazione del 29 novembre 2026: quattro oggetti, cinque pilastri](@/aktuelles/abstimmung-29-november-2026.it.md).
+Quattro oggetti: due accolti, due respinti. La contestualizzazione completa si trova nell'articolo [Votazione del 29 novembre 2026: quattro oggetti, cinque pilastri](@/aktuelles/abstimmung-29-november-2026.it.md).
 
-**Decreto federale sul finanziamento aggiuntivo dell'AVS mediante un aumento dell'IVA.** Vuole finanziare ulteriormente l'AVS con un'IVA più alta; in quanto modifica costituzionale, il decreto è sottoposto obbligatoriamente al popolo. Il consumo invece del salario come base di finanziamento rientra nella nostra logica — la tensione è il finanziamento parziale: insieme al contributo della Confederazione circa la metà dei costi, il resto rimane aperto. → Pilastri [Reddito di base](@/grundeinkommen.it.md) e [Stato aperto](@/offener-staat.it.md). Consiglio federale e Parlamento: sì.
+**Decreto federale sul finanziamento aggiuntivo dell'AVS mediante un aumento dell'IVA.** Voleva finanziare ulteriormente l'AVS con un'IVA più alta; in quanto modifica costituzionale, il decreto è stato sottoposto obbligatoriamente al popolo. Il consumo invece del salario come base di finanziamento rientra nella nostra logica — la tensione è il finanziamento parziale: insieme al contributo della Confederazione circa la metà dei costi, il resto rimane aperto. → Pilastri [Reddito di base](@/grundeinkommen.it.md) e [Stato aperto](@/offener-staat.it.md). Popolo: no (55,2 %), Cantoni: no (21½ a 1½).
 
-**Iniziativa popolare « Per una limitazione dei fuochi d'artificio ».** Vuole vietare in tutta la Svizzera la vendita e l'uso di fuochi d'artificio rumorosi da parte dei privati. Nomina un problema reale delle città densificate — la tensione è il livello: un articolo costituzionale per una regola che oggi i Comuni possono fissare da sé. → Pilastro [Città e abitare](@/stadte-wohnen.it.md). Consiglio federale e Parlamento: no.
+**Iniziativa popolare « Per una limitazione dei fuochi d'artificio ».** Voleva vietare in tutta la Svizzera la vendita e l'uso di fuochi d'artificio rumorosi da parte dei privati. Nomina un problema reale delle città densificate — la tensione è il livello: un articolo costituzionale per una regola che oggi i Comuni possono fissare da sé. → Pilastro [Città e abitare](@/stadte-wohnen.it.md). Popolo: sì (59,8 %), Cantoni: tutti sì.
 
-**Iniziativa popolare « Sì a imposte federali eque anche per i coniugi – Basta con la discriminazione del matrimonio! ».** Vuole abolire la penalizzazione del matrimonio nell'imposta federale diretta mantenendo la tassazione congiunta dei coniugi — un modello diverso dall'imposizione individuale accettata a marzo. L'obiettivo è deciso — la tensione è il doppione: due sistemi per le stesse persone, con perdite fino a 3 miliardi. → Pilastro [Stato aperto](@/offener-staat.it.md). Consiglio federale e Parlamento: no.
+**Iniziativa popolare « Sì a imposte federali eque anche per i coniugi – Basta con la discriminazione del matrimonio! ».** Voleva abolire la penalizzazione del matrimonio nell'imposta federale diretta mantenendo la tassazione congiunta dei coniugi — un modello diverso dall'imposizione individuale accettata a marzo. L'obiettivo è deciso — la tensione è il doppione: due sistemi per le stesse persone, con perdite fino a 3 miliardi. → Pilastro [Stato aperto](@/offener-staat.it.md). Popolo: no (58,9 %), Cantoni: no (20½ a 2½).
 
-**Modifica della legge federale sul materiale bellico.** Vuole allentare le regole per l'esportazione di materiale bellico: forniture a Stati partner anche in caso di conflitto, meno dichiarazioni di non riesportazione e una clausola che permette al Consiglio federale di derogare ai criteri di autorizzazione in circostanze straordinarie; un referendum porta l'oggetto al popolo. La capacità di protezione ha bisogno di una base industriale — la tensione è il controllo: apprezzamento dell'esecutivo invece di regole chiare nella legge. → Pilastri [Neutralità e pace](@/neutralitaet-frieden.it.md) e [Energia e resilienza](@/energy-resilience.it.md). Consiglio federale e Parlamento: sì.
+**Modifica della legge federale sul materiale bellico.** Voleva allentare le regole per l'esportazione di materiale bellico: forniture a Stati partner anche in caso di conflitto, meno dichiarazioni di non riesportazione e una clausola che permette al Consiglio federale di derogare ai criteri di autorizzazione in circostanze straordinarie; un referendum ha portato l'oggetto al popolo. La capacità di protezione ha bisogno di una base industriale — la tensione è il controllo: apprezzamento dell'esecutivo invece di regole chiare nella legge. → Pilastri [Neutralità e pace](@/neutralitaet-frieden.it.md) e [Energia e resilienza](@/energy-resilience.it.md). Popolo: sì (54,3 %).
 
 ---
 
-## Ultima votazione — 27 settembre 2026
+## Prima — 27 settembre 2026
 
 Due iniziative popolari, entrambe respinte. La contestualizzazione completa si trova nell'articolo [Votazione del 27 settembre 2026: due iniziative, tre pilastri](@/aktuelles/abstimmung-27-september-2026.it.md).
 
