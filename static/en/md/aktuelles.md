@@ -5,6 +5,7 @@
 
 Source: https://die-zukunft.ch/en/aktuelles/ · Publisher: The Future (Swiss political party, Basel)
 
+- [28 February 2027 vote: five proposals, six pillars](https://die-zukunft.ch/en/aktuelles/abstimmung-28-februar-2027/) (2026-12-24): On 28 February, Switzerland votes on the foie gras initiative, the democracy initiative, the agreement with Malaysia, the Nuclear Energy Act and the precedence of collective labour agreements over cantonal minimum wages. A reading along the programme of The Future.
 - [A new face – and why we build it in the open](https://die-zukunft.ch/en/aktuelles/neues-gesicht/) (2026-11-07): The Future has a new website: clearer in its message, deeper in its content, with a new brand. What has changed, how we decided and why we develop everything in public.
 - [29 November 2026 vote: four proposals, five pillars](https://die-zukunft.ch/en/aktuelles/abstimmung-29-november-2026/) (2026-09-18): On 29 November, Switzerland votes on additional AHV financing, the fireworks initiative, the married-couples initiative and the War Material Act. A reading along the programme of The Future.
 - [27 September 2026 vote: two initiatives, three pillars](https://die-zukunft.ch/en/aktuelles/abstimmung-27-september-2026/) (2026-09-16): On 27 September, Switzerland votes on the Neutrality Initiative and the Nutrition Initiative. A reading along the programme of The Future.

@@ -9,6 +9,22 @@ Switzerland votes on federal proposals four times a year. This page is a permane
 
 ---
 
+## Next vote — 28 February 2027
+
+Five proposals are on the ballot. The full framing is in the article [28 February 2027 vote: five proposals, six pillars](@/aktuelles/abstimmung-28-februar-2027.en.md).
+
+**Popular initiative "Yes to a ban on importing foie gras".** Seeks a constitutional ban on importing foie gras, including for personal use; an indirect counter-proposal relies on reporting, monitoring and a report. The tension is the tool: a ban in the constitution or a measurement in law. → Pillar [Open Government](@/offener-staat.en.md). Federal Council and Parliament: no.
+
+**Popular initiative "For a modern citizenship law (democracy initiative)".** Seeks a right to naturalisation after five years of lawful residence, with uniform conditions set by the Confederation. Clear rules that are the same everywhere fit our logic; the bar itself is a question of values that our programme leaves open. → Pillars [Talent, Integration & Rule of Law](@/talent-integration.en.md) and [Open Government](@/offener-staat.en.md). Federal Council and Parliament: no.
+
+**EFTA-Malaysia economic partnership agreement.** Removes tariffs and grants palm oil quotas only under sustainability conditions; a referendum brings the agreement to the people. Market access and more widely spread dependencies speak for it, the tension is enforcing the sustainability rules. → Pillars [Research, Innovation & Commons](@/research-innovation.en.md) and [Energy & Infrastructure Resilience](@/energy-resilience.en.md). Federal Council and Parliament: yes.
+
+**Amendment to the Nuclear Energy Act.** Lifts the ban on building new nuclear power plants and makes secured financing a condition; a referendum brings the proposal to the people, and a no would bring the blackout initiative to the ballot. A ban on a technology fits poorly with our standard of security of supply, the tension is the open cost question. → Pillars [Energy & Infrastructure Resilience](@/energy-resilience.en.md) and [Open Government](@/offener-staat.en.md). Federal Council and Parliament: yes.
+
+**Amendment to the act on declaring collective labour agreements generally binding.** Gives minimum wages in generally binding collective agreements precedence over cantonal minimum wages, even where they are lower; a referendum brings the proposal to the people. The tension is the order of precedence: social partners or cantonal electorate. → Pillars [Work Without Fear](@/uebergaenge.en.md) and [Basic Income](@/grundeinkommen.en.md). Parliament: yes.
+
+---
+
 ## Last vote — 29 November 2026
 
 Four proposals: two accepted, two rejected. The full framing is in the article [29 November 2026 vote: four proposals, five pillars](@/aktuelles/abstimmung-29-november-2026.en.md).

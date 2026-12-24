@@ -5,6 +5,7 @@
 
 Source: https://le-futur.ch/aktuelles/ · Publisher: Le Futur (Swiss political party, Basel)
 
+- [Votation du 28 février 2027 : cinq objets, six piliers](https://le-futur.ch/aktuelles/abstimmung-28-februar-2027/) (2026-12-24): Le 28 février, la Suisse vote sur l'initiative sur le foie gras, l'initiative pour la démocratie, l'accord avec la Malaisie, la loi sur l'énergie nucléaire et la primauté des conventions collectives sur les salaires minimaux cantonaux. Une lecture selon le programme de Le Futur.
 - [Un nouveau visage – et pourquoi nous le construisons ouvertement](https://le-futur.ch/aktuelles/neues-gesicht/) (2026-11-07): Le site de Le Futur fait peau neuve : un message plus clair, un contenu plus approfondi, une nouvelle marque. Ce qui a changé, comment nous avons décidé et pourquoi nous développons tout publiquement.
 - [Votation du 29 novembre 2026 : quatre objets, cinq piliers](https://le-futur.ch/aktuelles/abstimmung-29-november-2026/) (2026-09-18): Le 29 novembre, la Suisse vote sur le financement additionnel de l'AVS, l'initiative sur les feux d'artifice, l'initiative sur les couples mariés et la loi sur le matériel de guerre. Une lecture à partir du programme de Le Futur.
 - [Votation du 27 septembre 2026 : deux initiatives, trois piliers](https://le-futur.ch/aktuelles/abstimmung-27-september-2026/) (2026-09-16): Le 27 septembre, la Suisse vote sur l'initiative sur la neutralité et l'initiative sur l'alimentation. Une lecture à partir du programme de Le Futur.

@@ -8,6 +8,22 @@ La Suisse vote quatre fois par an sur des objets fédéraux. Cette page est une 
 
 ---
 
+## Prochaine votation — 28 février 2027
+
+Cinq objets sont soumis au vote. La mise en perspective complète se trouve dans l'article [Votation du 28 février 2027 : cinq objets, six piliers](@/aktuelles/abstimmung-28-februar-2027.fr.md).
+
+**Initiative populaire « Oui à l'interdiction d'importer du foie gras ».** Veut interdire dans la Constitution l'importation de foie gras, y compris pour l'usage personnel ; un contre-projet indirect mise sur la déclaration, le suivi et un rapport. La tension tient à l'outil : une interdiction dans la Constitution ou une mesure dans la loi. → Pilier [État ouvert](@/offener-staat.fr.md). Conseil fédéral et Parlement : non.
+
+**Initiative populaire « Pour un droit de la nationalité moderne (initiative pour la démocratie) ».** Veut un droit à la naturalisation après cinq ans de séjour légal, avec des conditions uniformes fixées par la Confédération. Des règles claires et identiques partout s'inscrivent dans notre logique ; le seuil lui-même est une question de valeurs que notre programme laisse ouverte. → Piliers [Talent, intégration & état de droit](@/talent-integration.fr.md) et [État ouvert](@/offener-staat.fr.md). Conseil fédéral et Parlement : non.
+
+**Accord de partenariat économique AELE-Malaisie.** Supprime des droits de douane et accorde des contingents d'huile de palme uniquement sous conditions de durabilité ; un référendum porte l'accord devant le peuple. L'accès aux marchés et des dépendances mieux réparties plaident pour, la tension tient à l'application des règles de durabilité. → Piliers [Recherche, innovation & communs](@/research-innovation.fr.md) et [Énergie & résilience des infrastructures](@/energy-resilience.fr.md). Conseil fédéral et Parlement : oui.
+
+**Modification de la loi sur l'énergie nucléaire.** Lève l'interdiction de construire de nouvelles centrales nucléaires et fait d'un financement assuré une condition ; un référendum porte l'objet devant le peuple, et en cas de non l'initiative Stop au blackout serait soumise au vote. Une interdiction technologique s'accorde mal avec notre critère de sécurité d'approvisionnement, la tension tient à la question ouverte des coûts. → Piliers [Énergie & résilience des infrastructures](@/energy-resilience.fr.md) et [État ouvert](@/offener-staat.fr.md). Conseil fédéral et Parlement : oui.
+
+**Modification de la loi sur l'extension du champ d'application des conventions collectives de travail.** Fait primer les salaires minimaux des CCT étendues sur les salaires minimaux cantonaux, même s'ils sont plus bas ; un référendum porte l'objet devant le peuple. La tension tient à l'ordre de priorité : partenaires sociaux ou corps électoral cantonal. → Piliers [Travailler sans peur](@/uebergaenge.fr.md) et [Revenu de base](@/grundeinkommen.fr.md). Parlement : oui.
+
+---
+
 ## Dernière votation — 29 novembre 2026
 
 Quatre objets : deux acceptés, deux rejetés. La mise en perspective complète se trouve dans l'article [Votation du 29 novembre 2026 : quatre objets, cinq piliers](@/aktuelles/abstimmung-29-november-2026.fr.md).

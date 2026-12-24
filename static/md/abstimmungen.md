@@ -9,6 +9,22 @@ Die Schweiz stimmt viermal pro Jahr über Bundesvorlagen ab. Diese Seite ist ein
 
 ---
 
+## Nächste Abstimmung — 28. Februar 2027
+
+Fünf Vorlagen stehen zur Abstimmung. Die ausführliche Einordnung findet sich im Artikel [Abstimmung vom 28. Februar 2027: fünf Vorlagen, sechs Pfeiler](https://die-zukunft.ch/aktuelles/abstimmung-28-februar-2027/).
+
+**Volksinitiative «Ja zum Importverbot für Stopfleber».** Will die Einfuhr von Stopfleber in der Verfassung verbieten, auch für den Eigengebrauch; ein indirekter Gegenvorschlag setzt auf Meldepflicht, Beobachtung und Bericht. Die Spannung ist das Werkzeug: ein Verbot in der Verfassung oder eine Messung im Gesetz. → Pfeiler [Offener Staat](https://die-zukunft.ch/offener-staat/). Bundesrat und Parlament: Nein.
+
+**Volksinitiative «Für ein modernes Bürgerrecht (Demokratie-Initiative)».** Will einen Anspruch auf Einbürgerung nach fünf Jahren rechtmässigem Aufenthalt, mit einheitlichen Bedingungen durch den Bund. Klare, überall gleiche Regeln liegen in unserer Logik; die Messlatte selbst ist eine Wertungsfrage, die unser Programm offen lässt. → Pfeiler [Talent, Integration & Rechtsstaat](https://die-zukunft.ch/talent-integration/) und [Offener Staat](https://die-zukunft.ch/offener-staat/). Bundesrat und Parlament: Nein.
+
+**Wirtschaftspartnerschaftsabkommen EFTA-Malaysia.** Baut Zölle ab und gewährt Palmöl-Kontingente nur unter Nachhaltigkeitsbestimmungen; ein Referendum bringt das Abkommen vors Volk. Marktzugang und breiter verteilte Abhängigkeiten sprechen dafür, die Spannung ist die Durchsetzung der Nachhaltigkeitsregeln. → Pfeiler [Forschung, Innovation & Commons](https://die-zukunft.ch/research-innovation/) und [Energie & Infrastruktur-Resilienz](https://die-zukunft.ch/energy-resilience/). Bundesrat und Parlament: Ja.
+
+**Änderung des Kernenergiegesetzes.** Hebt das Neubauverbot für Kernkraftwerke auf und macht eine gesicherte Finanzierung zur Bedingung; ein Referendum bringt die Vorlage vors Volk, bei einem Nein käme die Blackout-Initiative zur Abstimmung. Ein Technologieverbot passt schlecht zu unserem Massstab der Versorgungssicherheit, die Spannung ist die offene Kostenfrage. → Pfeiler [Energie & Infrastruktur-Resilienz](https://die-zukunft.ch/energy-resilience/) und [Offener Staat](https://die-zukunft.ch/offener-staat/). Bundesrat und Parlament: Ja.
+
+**Änderung des Gesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.** Lässt Mindestlöhne in allgemeinverbindlichen GAV kantonalen Mindestlöhnen vorgehen, auch wenn sie tiefer liegen; ein Referendum bringt die Vorlage vors Volk. Die Spannung ist die Rangfolge: Sozialpartner oder kantonale Stimmbevölkerung. → Pfeiler [Arbeit ohne Angst](https://die-zukunft.ch/uebergaenge/) und [Grundeinkommen](https://die-zukunft.ch/grundeinkommen/). Parlament: Ja.
+
+---
+
 ## Letzte Abstimmung — 29. November 2026
 
 Vier Vorlagen: zwei angenommen, zwei abgelehnt. Die ausführliche Einordnung findet sich im Artikel [Abstimmung vom 29. November 2026: vier Vorlagen, fünf Pfeiler](https://die-zukunft.ch/aktuelles/abstimmung-29-november-2026/).

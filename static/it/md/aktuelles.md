@@ -5,6 +5,7 @@
 
 Source: https://il-futuro.ch/aktuelles/ · Publisher: Il Futuro (Swiss political party, Basel)
 
+- [Votazione del 28 febbraio 2027: cinque oggetti, sei pilastri](https://il-futuro.ch/aktuelles/abstimmung-28-februar-2027/) (2026-12-24): Il 28 febbraio la Svizzera vota sull'iniziativa sul foie gras, sull'iniziativa per la democrazia, sull'accordo con la Malesia, sulla legge sull'energia nucleare e sulla precedenza dei contratti collettivi sui salari minimi cantonali. Una lettura secondo il programma di Il Futuro.
 - [Un volto nuovo – e perché lo costruiamo apertamente](https://il-futuro.ch/aktuelles/neues-gesicht/) (2026-11-07): Il sito di Il Futuro è nuovo: più chiaro nel messaggio, più approfondito nei contenuti, con un nuovo marchio. Cosa è cambiato, come abbiamo deciso e perché sviluppiamo tutto pubblicamente.
 - [Votazione del 29 novembre 2026: quattro oggetti, cinque pilastri](https://il-futuro.ch/aktuelles/abstimmung-29-november-2026/) (2026-09-18): Il 29 novembre la Svizzera vota sul finanziamento aggiuntivo dell'AVS, sull'iniziativa sui fuochi d'artificio, sull'iniziativa sui coniugi e sulla legge sul materiale bellico. Una lettura a partire dal programma di Il Futuro.
 - [Votazione del 27 settembre 2026: due iniziative, tre pilastri](https://il-futuro.ch/aktuelles/abstimmung-27-september-2026/) (2026-09-16): Il 27 settembre la Svizzera vota sull'iniziativa sulla neutralità e sull'iniziativa sull'alimentazione. Una lettura a partire dal programma di Il Futuro.

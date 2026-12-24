@@ -8,6 +8,22 @@ La Svizzera vota quattro volte all'anno su oggetti federali. Questa pagina è un
 
 ---
 
+## Prossima votazione — 28 febbraio 2027
+
+Cinque oggetti sono in votazione. La contestualizzazione completa si trova nell'articolo [Votazione del 28 febbraio 2027: cinque oggetti, sei pilastri](@/aktuelles/abstimmung-28-februar-2027.it.md).
+
+**Iniziativa popolare « Sì al divieto di importare foie gras ».** Vuole vietare nella Costituzione l'importazione di foie gras, anche per uso personale; un controprogetto indiretto punta su notifica, monitoraggio e rapporto. La tensione sta nello strumento: un divieto nella Costituzione o una misurazione nella legge. → Pilastro [Stato aperto](@/offener-staat.it.md). Consiglio federale e Parlamento: no.
+
+**Iniziativa popolare « Per un diritto di cittadinanza moderno (iniziativa per la democrazia) ».** Vuole un diritto alla naturalizzazione dopo cinque anni di soggiorno legale, con condizioni uniformi fissate dalla Confederazione. Regole chiare e uguali ovunque rientrano nella nostra logica; l'asticella stessa è una questione di valori che il nostro programma lascia aperta. → Pilastri [Talento, integrazione & stato di diritto](@/talent-integration.it.md) e [Stato aperto](@/offener-staat.it.md). Consiglio federale e Parlamento: no.
+
+**Accordo di partenariato economico AELS-Malesia.** Abolisce dazi e concede contingenti di olio di palma solo a condizioni di sostenibilità; un referendum porta l'accordo al popolo. Accesso ai mercati e dipendenze meglio distribuite parlano a favore, la tensione sta nell'applicazione delle regole di sostenibilità. → Pilastri [Ricerca, innovazione & beni comuni](@/research-innovation.it.md) e [Energia & resilienza delle infrastrutture](@/energy-resilience.it.md). Consiglio federale e Parlamento: sì.
+
+**Modifica della legge sull'energia nucleare.** Abolisce il divieto di costruire nuove centrali nucleari e fa di un finanziamento garantito una condizione; un referendum porta l'oggetto al popolo, e in caso di no l'iniziativa contro il blackout andrebbe al voto. Un divieto tecnologico si accorda male con il nostro criterio di sicurezza dell'approvvigionamento, la tensione sta nella questione aperta dei costi. → Pilastri [Energia & resilienza delle infrastrutture](@/energy-resilience.it.md) e [Stato aperto](@/offener-staat.it.md). Consiglio federale e Parlamento: sì.
+
+**Modifica della legge concernente il conferimento del carattere obbligatorio generale ai contratti collettivi di lavoro.** Fa prevalere i salari minimi dei CCL di obbligatorietà generale sui salari minimi cantonali, anche se più bassi; un referendum porta l'oggetto al popolo. La tensione sta nell'ordine di precedenza: parti sociali o elettorato cantonale. → Pilastri [Lavorare senza paura](@/uebergaenge.it.md) e [Reddito di base](@/grundeinkommen.it.md). Parlamento: sì.
+
+---
+
 ## Ultima votazione — 29 novembre 2026
 
 Quattro oggetti: due accolti, due respinti. La contestualizzazione completa si trova nell'articolo [Votazione del 29 novembre 2026: quattro oggetti, cinque pilastri](@/aktuelles/abstimmung-29-november-2026.it.md).
