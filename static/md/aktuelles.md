@@ -5,6 +5,7 @@
 
 Source: https://die-zukunft.ch/aktuelles/ · Publisher: Die Zukunft (Swiss political party, Basel)
 
+- [2026 im Rückblick, und was 2027 ansteht](https://die-zukunft.ch/aktuelles/rueckblick-2026/) (2026-12-27): Dreizehn Pfeiler, 21 Notizen mit Quellen, vier Abstimmungen eingeordnet: was Die Zukunft 2026 erarbeitet hat, wo die Schweiz bei unseren Zielen steht und welche Entscheide 2027 anstehen.
 - [Abstimmung vom 28. Februar 2027: fünf Vorlagen, sechs Pfeiler](https://die-zukunft.ch/aktuelles/abstimmung-28-februar-2027/) (2026-12-24): Am 28. Februar stimmt die Schweiz über die Stopfleber-Initiative, die Demokratie-Initiative, das Abkommen mit Malaysia, das Kernenergiegesetz und den Vorrang von Gesamtarbeitsverträgen vor kantonalen Mindestlöhnen ab. Eine Lesart entlang des Programms von Die Zukunft.
 - [Ein neues Gesicht – und warum wir es offen bauen](https://die-zukunft.ch/aktuelles/neues-gesicht/) (2026-11-07): Die Website von Die Zukunft ist neu: klarer in der Botschaft, tiefer im Inhalt, mit neuer Marke. Was sich verändert hat, wie wir entschieden haben und warum wir alles öffentlich entwickeln.
 - [Abstimmung vom 29. November 2026: vier Vorlagen, fünf Pfeiler](https://die-zukunft.ch/aktuelles/abstimmung-29-november-2026/) (2026-09-18): Am 29. November stimmt die Schweiz über die AHV-Zusatzfinanzierung, die Feuerwerksinitiative, die Ehepaar-Initiative und das Kriegsmaterialgesetz ab. Eine Lesart entlang des Programms von Die Zukunft.
